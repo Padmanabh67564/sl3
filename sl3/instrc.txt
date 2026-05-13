@@ -1,0 +1,6 @@
+1) preprocessing normalise and remove attributes(normalise is under unsupervised)
+also do classification -> tree-> j48 and clustering
+
+2) do preprocessing-> numerical to nominal-> it is under filter,unsupervised,attribute then select attribute 9-12-> apply apriori
+
+3) classifier->bayes->nayebayes-> 10 fold
